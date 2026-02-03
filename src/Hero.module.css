@@ -1,0 +1,45 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  padding: 140px 80px;
+  gap: 60px;
+  background:
+    radial-gradient(circle at 20% 20%, #1e40af, transparent 40%),
+    linear-gradient(to bottom, #020617, #0b1220);
+}
+
+.content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  max-width: 520px;
+  margin-bottom: 40px;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  padding: 14px 26px;
+  border-radius: 6px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid var(--accent);
+}
+
+.visual img {
+  width: 100%;
+  max-width: 520px;
+}
